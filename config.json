@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingponnect",
+        "uuid": 896700,
+        "checksum": "usmi0d"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
