@@ -1,0 +1,12 @@
+body { background: #75d4b9; margin: 0; font-family: sans-serif; }
+.storefront-container { padding: 33px; display: flex; }
+.block-invoice-0 { color: #d9f6ce; font-size: 14px; margin-bottom: 5px; }
+.block-helper-1 { color: #6a25fd; font-size: 13px; margin-bottom: 5px; }
+.block-router-2 { color: #518fbd; font-size: 13px; margin-bottom: 5px; }
+.block-user-3 { color: #a26e5e; font-size: 15px; margin-bottom: 5px; }
+.block-cache-4 { color: #7da882; font-size: 12px; margin-bottom: 5px; }
+.block-notify-5 { color: #da3fbf; font-size: 18px; margin-bottom: 5px; }
+.block-email-6 { color: #7f10d1; font-size: 16px; margin-bottom: 5px; }
+.block-logger-7 { color: #5bfc46; font-size: 13px; margin-bottom: 5px; }
+.block-sms-8 { color: #d269c9; font-size: 17px; margin-bottom: 5px; }
+.block-payment-9 { color: #12d7d7; font-size: 14px; margin-bottom: 5px; }
